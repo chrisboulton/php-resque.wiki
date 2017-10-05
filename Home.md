@@ -4,7 +4,8 @@ You can use go workers that register and run jobs just like a php worker.
 
 [https://www.goworker.org](https://www.goworker.org/)
 
-Demo PHP Client
+####Demo PHP Client
+The code below will add jobs that the demo go worker on goworker.org will read.
 
     <?php
 
